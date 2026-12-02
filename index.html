@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takehiko Inoue — Mangaka, Artist, Painter</title>
+  <meta name="description" content="Fan site about Takehiko Inoue, creator of Slam Dunk, Vagabond and Real.">
+  <meta property="og:title" content="Takehiko Inoue — Mangaka, Artist, Painter">
+  <meta property="og:description" content="Fan site about the creator of Slam Dunk, Vagabond and Real.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/portada.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23E10600'/></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Jim+Nightshade&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="hero" id="top">
+    <img class="hero__bg" src="img/portada.jpg" alt="Manga panel from Vagabond: Musashi mid-duel, seen from above" width="1824" height="1300">
+    <div class="hero__sun" aria-hidden="true"></div>
+
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav__brand" href="#top">T.I.</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <ul class="nav__list" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#awards">Awards</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero__content">
+      <h1 class="hero__title">Takehiko Inoue</h1>
+      <p class="hero__subtitle">Mangaka · Artist · Painter</p>
+    </div>
+    <span class="hero__scroll" aria-hidden="true"></span>
+  </header>
+
+  <main id="main">
+    <!-- ABOUT -->
+    <section class="section section--white" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__text reveal">
+          <p class="eyebrow">01 — About</p>
+          <h2 id="about-title">Drawing the weight of a single moment</h2>
+          <p>Takehiko Inoue was born in 1967 in Kagoshima, Japan. He rose to fame with <em>Slam Dunk</em>, the basketball series that became a cultural phenomenon in Japan and beyond.</p>
+          <p>He then turned to <em>Vagabond</em>, a brush-and-ink retelling of the life of Miyamoto Musashi, and <em>Real</em>, a human story about wheelchair basketball. Alongside manga, he has developed a parallel career in painting and exhibitions.</p>
+        </div>
+        <ul class="stats reveal">
+          <!-- VERIFY: figures are approximate; update them if you need exact numbers -->
+          <li class="stats__item"><span class="stats__num">35+</span><span class="stats__label">Years of career</span></li>
+          <li class="stats__item"><span class="stats__num">3</span><span class="stats__label">Major series</span></li>
+          <li class="stats__item"><span class="stats__num">80+</span><span class="stats__label">Volumes published</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <!--
+      HOW TO REPLACE THE IMAGES:
+      Put your own images in /img/ and update each src below.
+      Cards 01–03 use your own files (project-01.jpg, project-02.jpg, project-03.webp).
+      Cards 04–06 use SVG placeholders (project-04.svg … project-06.svg).
+      Keep a similar 3:4 ratio; object-fit: cover handles the rest.
+    -->
+    <section class="section section--black" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="eyebrow reveal">02 — Projects</p>
+        <h2 id="projects-title" class="reveal">Selected works</h2>
+        <ul class="grid">
+          <li class="card reveal">
+            <div class="card__media"><img src="img/project-01.jpg" loading="lazy" alt="Slam Dunk volume 1 cover: Hanamichi Sakuragi holding a basketball"></div>
+            <h3 class="card__title">Slam Dunk</h3>
+            <p class="card__year">1990 – 1996</p>
+            <p class="card__text">A delinquent joins his school's basketball team.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__media"><img src="img/project-02.jpg" loading="lazy" alt="Vagabond volume 1 cover: close-up portrait of Musashi in blue ink"></div>
+            <h3 class="card__title">Vagabond</h3>
+            <p class="card__year">1998 – present</p><!-- VERIFY: ongoing/hiatus status -->
+            <p class="card__text">The life of Miyamoto Musashi, drawn in ink and brush.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__media"><img src="img/project-03.webp" loading="lazy" alt="Real volume 9 cover: a man with his hand at his jaw"></div>
+            <h3 class="card__title">Real</h3>
+            <p class="card__year">1999 – present</p><!-- VERIFY -->
+            <p class="card__text">Wheelchair basketball and the fight to keep going.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__media"><img src="img/project-04.svg" loading="lazy" alt="Placeholder for Buzzer Beater"></div>
+            <h3 class="card__title">Buzzer Beater</h3>
+            <p class="card__year">1997</p><!-- VERIFY -->
+            <p class="card__text">A short basketball story set in a futuristic league.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__media"><img src="img/project-05.svg" loading="lazy" alt="Placeholder for Pepita"></div>
+            <h3 class="card__title">Pepita</h3>
+            <p class="card__year">2000s</p><!-- VERIFY -->
+            <p class="card__text">An illustrated sketchbook series from his personal practice.</p>
+          </li>
+          <li class="card reveal">
+            <div class="card__media"><img src="img/project-06.svg" loading="lazy" alt="Placeholder for Water of Life and exhibitions"></div>
+            <h3 class="card__title">Water of Life</h3>
+            <p class="card__year">Exhibitions</p><!-- VERIFY: title and dates -->
+            <p class="card__text">Large-scale painting and gallery exhibitions.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- AWARDS -->
+    <section class="section section--white" id="awards" aria-labelledby="awards-title">
+      <div class="container">
+        <p class="eyebrow reveal">03 — Awards</p>
+        <h2 id="awards-title" class="reveal">Recognition</h2>
+        <ol class="timeline">
+          <li class="timeline__item reveal"><!-- VERIFY: year -->
+            <span class="timeline__year">1995</span>
+            <p><strong>Shogakukan Manga Award</strong><br>Slam Dunk</p>
+          </li>
+          <li class="timeline__item reveal"><!-- VERIFY: year -->
+            <span class="timeline__year">2000</span>
+            <p><strong>Kodansha Manga Award</strong><br>Vagabond</p>
+          </li>
+          <li class="timeline__item reveal"><!-- VERIFY: year -->
+            <span class="timeline__year">2002</span>
+            <p><strong>Osamu Tezuka Culture Award (Grand Prize)</strong><br>Vagabond</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__name">Takehiko Inoue</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer__list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#awards">Awards</a></li>
+        </ul>
+      </nav>
+      <ul class="footer__list">
+        <li><a href="#">Official site</a></li>
+        <li><a href="#">Social</a></li>
+      </ul>
+    </div>
+    <p class="container footer__note">© <span id="year"></span> · Fan site, not officially affiliated.</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
